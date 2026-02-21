@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Multi Shop{% endblock %}</title>
+    {% include 'includes/header.html' %}
+</head>
+<body>
+    {% include 'includes/topbar.html' %}
+    {% include 'includes/navbar.html' %}
+    
+    {% block content %}{% endblock %}
+    
+    {% include 'includes/footer.html' %}
+    
+    {% include 'includes/scripts.html' %}
+</body>
+</html>
